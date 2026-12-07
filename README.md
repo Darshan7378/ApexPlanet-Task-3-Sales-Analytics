@@ -164,9 +164,10 @@ Add your dashboard screenshot here:
 
 `![Sales Analytics Dashboard](screenshots/dashboard.png)`
 
-### Live Dashboard
 
-**Dashboard Link:** Add your deployed GitHub Pages URL here after publishing.
+## Live Dashboard
+
+[Click here to view the Interactive Sales Dashboard](https://darshan7378.github.io/ApexPlanet-Task-3-Sales-Analytics/)
 
 ## Project Structure
 
